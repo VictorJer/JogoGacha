@@ -1,0 +1,1 @@
+-- Ponto de entrada da interface e das interações do jogador.
