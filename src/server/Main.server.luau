@@ -1,0 +1,2 @@
+-- Ponto de entrada dos sistemas do servidor.
+-- A lógica de giros, renda e salvamento deve ser validada no servidor.
