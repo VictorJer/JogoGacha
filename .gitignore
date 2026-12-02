@@ -1,0 +1,12 @@
+# Arquivos locais da ferramenta
+.tools/
+
+# Arquivos de lugar gerados localmente
+*.rbxl
+*.rbxlx
+
+# Arquivos temporários
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
