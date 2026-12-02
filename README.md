@@ -45,3 +45,11 @@ Os arquivos não são enviados ao GitHub automaticamente pelo Rojo. Depois de ca
 `git push`
 
 Para trazer mudanças feitas por outras pessoas: `git pull`.
+
+## OpenSpec
+
+O OpenSpec organiza propostas de mudança, especificações e tarefas antes da implementação. A configuração do projeto está em `openspec/config.yaml`; as especificações aprovadas ficam em `openspec/specs/` e as propostas em `openspec/changes/`. O PRD em `docs/PRD.md` continua sendo a referência de produto.
+
+A integração com Codex está em `.agents/skills/`. Depois de reabrir ou recarregar o projeto no Codex, escolha a skill **openspec-propose** para planejar uma funcionalidade. Para implementar uma proposta pronta, use **openspec-apply-change**; ao concluí-la, use **openspec-archive-change**. Os comandos do terminal, como `openspec list`, servem para consultar o estado das mudanças.
+
+O executável OpenSpec é instalado na máquina, enquanto a configuração e as skills deste projeto ficam versionadas no Git.

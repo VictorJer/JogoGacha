@@ -1,0 +1,10 @@
+schema: spec-driven
+
+context: |
+  Language: pt-BR
+  All artifacts must be written in pt-BR.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+  Projeto: jogo Roblox de coleção gacha com personagens que geram dinheiro quando colocados na base.
+  Referência de produto: docs/PRD.md. Confirme decisões em aberto antes de tratá-las como requisitos finais.
+  Código: Luau sincronizado com Roblox Studio pelo Rojo, conforme default.project.json.
+  Lógica de giros, economia e salvamento deve ser validada no servidor.
