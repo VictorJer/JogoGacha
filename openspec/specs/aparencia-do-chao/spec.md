@@ -1,4 +1,4 @@
-# aparencia-do-chao Specification
+﻿# aparencia-do-chao Specification
 
 ## Purpose
 
